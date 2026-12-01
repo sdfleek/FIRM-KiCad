@@ -2771,7 +2771,7 @@
 	(footprint "HPRC_Regulators:TPS62162DSGR"
 		(layer "F.Cu")
 		(uuid "2b7bc6ae-541f-41fa-8a89-c9c50d6a471a")
-		(at 135.165 113.075)
+		(at 157 143.5)
 		(property "Reference" "PS1"
 			(at 0.292 -1.7934 0)
 			(layer "F.SilkS")
@@ -17463,7 +17463,7 @@
 	(footprint "HPRC_Regulators:IC_TPS2121RUXR"
 		(layer "F.Cu")
 		(uuid "b71650cd-52fa-42c6-b42f-8a401776a749")
-		(at 130.49 109.075)
+		(at 169.75 94.35)
 		(property "Reference" "U3"
 			(at 0.532 -2.2064 0)
 			(layer "F.SilkS")
@@ -24258,6 +24258,17 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(gr_rect
+		(start 198 81.5)
+		(end 228.5 111.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "17ae9d6f-ba39-427c-935d-acf094f0d24e")
 	)
 	(embedded_fonts no)
 	(embedded_files
